@@ -33,6 +33,7 @@ Open the folder on github.com (for example `files`), click **Add file > Upload f
 |---|---|
 | Home page: name, intro, buttons, quick facts, My Portfolio panel, research cards, short bio | `index.html` |
 | Research list and the "At a glance" table | `research/index.html` |
+| Reddit pitch page | `research/reddit/index.html` |
 | FTAI pitch page | `research/ftai-aviation/index.html` |
 | Boot Barn pitch page | `research/boot-barn/index.html` |
 | DISCO pitch page | `research/disco/index.html` |
